@@ -44,3 +44,6 @@ PS: There is also a Windows and Linux version planned, and also a HW dongle whic
 * Choose under “Detected mouse devices” the profile to be used for this mouse, or under “Manage profiles” assign the mouse to a profile.
 * Go to “Buttons & Gestures” and check if all your buttons can be detected. Move them on the graphic to fit your actual mouse. Configure the actions as you like.
   * If some buttons are not connected, go to “Mouse wizard” and follow the instructions. If the buttons are still not connected, you can send the report to MouseMojo and the app will be adapted accordingly.
+
+
+macOS 13 or later recommended
