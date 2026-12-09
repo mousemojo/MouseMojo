@@ -1,4 +1,4 @@
-This is MouseMojo, an app for macOS which lets you freely remap key combinations, OS actions and more to any key of your mouse.
+This is MouseMojo, an app for macOS which lets you freely remap button combinations, OS actions and more to any button of your mouse.
 
 I know that there exists already a lot of similar SW, but from what I have seen most of them lack on several points, e.g.:
 
