@@ -1,0 +1,40 @@
+MouseMojo Open Beta – End User License Agreement (EULA)
+As of: 8 December 2026
+
+Contact: MouseMojoHQ@gmail.com
+
+1. Scope. This agreement governs the use of the open beta of MouseMojo (app,
+helper service and accompanying files, the "Software"). By installing or
+using it you agree to it. The Software remains the property of the copyright
+holder; you only receive the rights described here.
+
+2. Open beta and end date. The open beta is free and intended for testing.
+It ends on a fixed end date. From that day the app turns your
+assignments off ("Open-Beta Testphase finished"); your mice then work as
+without the app. Features may change or be removed during the beta. There is
+no entitlement to an extension, a later version or any particular feature.
+
+3. Licence. You may use the Software free of charge on your own computers,
+privately or for work, until the end date.
+
+4. Not permitted: selling, renting or distributing modified copies;
+circumventing the end date or other protective measures; decompiling or
+reverse engineering except as expressly permitted by law.
+
+5. Privacy. The Software works locally. It does not send usage data, mouse
+data or configurations to the provider. Reports are only sent if you send
+them yourself from your mail app.
+
+6. Liability. The open beta is provided free of charge and without warranty.
+The provider is only liable for intent, gross negligence and fraudulently
+concealed defects, and without limitation for injury to life, body or health
+and under product liability law.
+
+7. Trademarks. Device makers and brands named (e.g. Apple, Corsair, Logitech,
+Razer) belong to their owners. MouseMojo is not affiliated with or endorsed
+by them.
+
+8. German law applies, excluding the UN Convention on Contracts for the
+International Sale of Goods. Mandatory consumer protection law of your
+country of habitual residence remains unaffected. If any provision is
+invalid, the remaining provisions remain in effect.
