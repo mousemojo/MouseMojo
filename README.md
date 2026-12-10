@@ -41,7 +41,7 @@ Already tested mice with example profiles are:
 * Razer Basilisk X HyperSpeed (Bluetooth)
 * Razer DeathAdder Essential (USB cable)
 
-If you want to test it out, you can use the free test version here: [Beta Test Version](https://github.com/mousemojo/MouseMojo/releases/tag/v0.9.0-beta)
+If you want to test it out, you can use the free test version here: [Beta Test Version](https://github.com/mousemojo/MouseMojo/releases/tag/v0.9.0.1-beta)
 
 PS: There is also a Windows and Linux version planned, and also a HW dongle which runs the app if you do not want / cannot install SW on your machine. Let me know if you’re interested in it.
 
