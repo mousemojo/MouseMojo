@@ -2,7 +2,7 @@
   <img src="images/mousemojo-dark.webp" alt="MouseMojo: Buttons &amp; gestures of a Logitech G502 X Plus (dark design)" width="100%">
 </p>
 <p>
-  <img src="images/mousemojo-light.webp" alt="MouseMojo: Swipe gestures of an Elecom Huge Plus trackball (light design)" width="100%">
+  <img src="images/mousemojo-light.webp" alt="MouseMojo: Buttons &amp; gestures of an Elecom Huge Plus trackball" width="100%">
 </p>
 
 This is MouseMojo, an app for macOS which lets you freely remap button combinations, OS actions and more to any button of your mouse.
