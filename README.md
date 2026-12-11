@@ -54,3 +54,6 @@ PS: There is also a Windows and Linux version planned, and also a HW dongle whic
 
 
 macOS 13 or later recommended
+
+
+Protoarc EM06: To get the lower middle button detected, configure it as CTRL+UP in the Protoarc Hub. To reconfigure the scroll-button (Top-right) you need to reprogram the internal memory of the EM06, please contact me to give you a tool for that (MouseMojoHQ@gmail.com).
