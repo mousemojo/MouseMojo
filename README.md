@@ -25,6 +25,9 @@ It also wants to support Trackballs, like Elecom, and also has specific function
 
 * Modification of Pointer/Scroll speed and acceleration, Pinch-Zoom, horizontal scrolling, smooth-scrolling, endless-scrolling, RGB control (depends on the mouse), OS actions (like mute, volume up, window left/right, etc.), Macros, open app, run command, freely configurable Swipe and Wheel gestures, etc.
 
+## Tested Devices (with example profiles):
+
+
 There are already some devices tested, see the list below. Simpler Mice should just work. If you have a mouse with a special protocol there is the possibility to use the Mouse Wizard: It records your mouse-inputs, and can based on that change the way it communicates with the mouse or it can send a report to the App maker so that he can adapt the mouse detection based on that.
 Already tested mice with example profiles are:
 
@@ -45,7 +48,9 @@ Already tested mice with example profiles are:
 * 
 
 If you want to test it out, you can use the free test version here: 
+
 macOS: [Beta Test Version](https://github.com/mousemojo/MouseMojo/releases/tag/v0.9.0.1-beta)
+
 Windows: 
 
 PS: There is also a Linux version planned, and also a HW dongle which runs the app if you do not want / cannot install SW on your machine. Let me know if you’re interested in it.
