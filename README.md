@@ -50,11 +50,7 @@ Already tested mice with example profiles are:
 * Razer DeathAdder Essential (USB cable)
 * 
 
-If you want to test it out, you can use the free test version here: 
-
-macOS: [Beta Test Version](https://github.com/mousemojo/MouseMojo/releases/tag/v0.9.0.1-beta)
-
-Windows: 
+If you want to test it out, you can use the free test version here (macOS and Windows): [Beta Test Version](https://github.com/mousemojo/MouseMojo/releases/tag/v0.9.1-beta)
 
 PS: There is also a Linux version planned, and also a HW dongle which runs the app if you do not want / cannot install SW on your machine. Let me know if you’re interested in it.
 
