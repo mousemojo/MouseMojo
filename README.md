@@ -31,6 +31,8 @@ Already tested mice with example profiles are:
 * Corsair Ironclaw Wireless SE (Bluetooth, USB dongle, USB cable)
 * Corsair M65 RGB Ultra
 * Elecom Huge Plus (Bluetooth, USB dongle, USB cable)
+* Kensington Slimblade Pro(Bluetooth, USB dongle, USB cable)
+* Keychron Nape Pro (Bluetooth, USB dongle, USB cable)
 * Logitech G402
 * Logitech G502 X Plus (USB dongle, USB cable)
 * Logitech M585/M590 (Bluetooth)
@@ -40,10 +42,13 @@ Already tested mice with example profiles are:
 * ProtoArc EM06 (Bluetooth, USB dongle, USB cable)
 * Razer Basilisk X HyperSpeed (Bluetooth)
 * Razer DeathAdder Essential (USB cable)
+* 
 
-If you want to test it out, you can use the free test version here: [Beta Test Version](https://github.com/mousemojo/MouseMojo/releases/tag/v0.9.0.1-beta)
+If you want to test it out, you can use the free test version here: 
+macOS: [Beta Test Version](https://github.com/mousemojo/MouseMojo/releases/tag/v0.9.0.1-beta)
+Windows: 
 
-PS: There is also a Windows and Linux version planned, and also a HW dongle which runs the app if you do not want / cannot install SW on your machine. Let me know if you’re interested in it.
+PS: There is also a Linux version planned, and also a HW dongle which runs the app if you do not want / cannot install SW on your machine. Let me know if you’re interested in it.
 
 ## How to:
 
@@ -53,8 +58,17 @@ PS: There is also a Windows and Linux version planned, and also a HW dongle whic
   * If some buttons are not connected, go to “Mouse wizard” and follow the instructions. If the buttons are still not connected, you can send the report to MouseMojo and the app will be adapted accordingly.
 
 
-macOS 13 or later recommended
+macOS 13 / Windows 11 or later recommended
 
+## Restrictions:
 
+* Mac/Win: Ironclaw Profile Up/Down reallocation does not work over BT.
+* Mac/Win: Ironclaw LED Control does not work over BT.
+* Mac/Win/Linux: The scroll button on the EM06 gets not recognized unless the firmware of the EM06 is adapted (contact MouseMojoHQ@gmail.com).
+* Mac/Win/Linux: The lower middle button of the EM06 needs to be mapped to CTRL+UP in the EM06 SW.
+* Win: Elecom Huge Plus in BT needs to have CTRL+F10, CTRL+F11, CTRL+F12 configured from the Elecom Mouse Assistant in HW Mode.
+* Mac/Win/Linux: Nape Pro nees to be configured like that: M1 -> Left-Click, M2 -> Right-Click, 01 -> Back, 02 -> Middle-Click, 03 -> Forward, 04 -> CTRL+F12
+* Win: These mice need to have USBPcap installed: Elecom Huge Plus (USB+Dongle), Logitech G502 X Plus (USB+Dongle), Corsair Ironclaw Wireless SE (BT)
+* Mac/Win/Linux: Smooth Scrolling might scroll multiple pages in pdf viewers, for that you can assign Smooth-Scrolling ON/OFF as key binding.
+* Win: The Windows App is not yet signed.
 
-Protoarc EM06: To get the lower middle button detected, configure it as CTRL+UP in the Protoarc Hub. To reconfigure the scroll-button (Top-right) you need to reprogram the internal memory of the EM06, please contact me to give you a tool for that (MouseMojoHQ@gmail.com).
