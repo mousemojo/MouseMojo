@@ -23,7 +23,7 @@ It also wants to support Trackballs, like Elecom, and also has specific function
 
 ## List of available functions:
 
-* Modification of Pointer/Scroll speed and acceleration, Pinch-Zoom, horizontal scrolling, smooth-scrolling, endless-scrolling, RGB control (depends on the mouse), OS actions (like mute, volume up, window left/right, etc.), Macros, open app, run command, freely configurable Swipe and Wheel gestures, etc.
+* Modification of Pointer/Scroll speed and acceleration, Pinch-Zoom, horizontal scrolling, smooth-scrolling, endless-scrolling, RGB control (depends on the mouse), OS actions (like mute, volume up, window left/right, etc.), Macros, open app, run command, freely configurable Swipe and Wheel gestures, configurable Ring with quick actions, etc.
 
 ## Tested Devices (with example profiles):
 
