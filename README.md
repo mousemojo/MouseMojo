@@ -71,7 +71,7 @@ macOS 13 / Windows 11 or later recommended
 * Mac/Win/Linux: The scroll button on the EM06 gets not recognized unless the firmware of the EM06 is adapted (contact MouseMojoHQ@gmail.com).
 * Mac/Win/Linux: The lower middle button of the EM06 needs to be mapped to CTRL+UP in the EM06 SW.
 * Win: Elecom Huge Plus in BT needs to have CTRL+F10, CTRL+F11, CTRL+F12 configured from the Elecom Mouse Assistant in HW Mode.
-* Mac/Win/Linux: Nape Pro nees to be configured like that: M1 -> Left-Click, M2 -> Right-Click, 01 -> Back, 02 -> Middle-Click, 03 -> Forward, 04 -> CTRL+F12
+* Mac/Win/Linux: Nape Pro nees to be configured like that in the on-board storage: M1 -> Left-Click, M2 -> Right-Click, 01 -> Back, 02 -> Middle-Click, 03 -> Forward, 04 -> CTRL+F12
 * Win: USBPcap needs to be installed if the mouse has 6 or more buttons and does not support HID++ or does not have on-board storage. From the already tested mice these are affected: Elecom Huge Plus (USB+Dongle), Logitech G502 X Plus (USB+Dongle), Corsair Ironclaw Wireless SE (BT). 
 * Mac/Win/Linux: Smooth Scrolling might scroll multiple pages in pdf viewers, for that you can assign Smooth-Scrolling ON/OFF as key binding.
 * Win: The Windows App is not yet signed. (Click More info → Run anyway to start the installation)
