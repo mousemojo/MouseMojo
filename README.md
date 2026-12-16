@@ -37,7 +37,7 @@ Already tested mice with example profiles are:
 * Corsair Ironclaw Wireless SE (Bluetooth, USB dongle, USB cable)
 * Corsair M65 RGB Ultra
 * Elecom Huge Plus (Bluetooth, USB dongle, USB cable)
-* Kensington Slimblade Pro(Bluetooth, USB dongle, USB cable)
+* Kensington Slimblade Pro (Bluetooth, USB dongle, USB cable)
 * Keychron Nape Pro (Bluetooth, USB dongle, USB cable)
 * Logitech G402
 * Logitech G502 X Plus (USB dongle, USB cable)
