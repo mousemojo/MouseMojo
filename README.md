@@ -8,7 +8,7 @@
   <img src="images/mousemojo-ring.webp" alt="MouseMojo: MojoRing with quick actions" width="100%">
 </p>
 
-This is MouseMojo, an app for macOS which lets you freely remap button combinations, OS actions and more to any button of your mouse.
+This is MouseMojo, an app which lets you freely remap button combinations, OS actions and more to any button of your mouse.
 
 I know that there exists already a lot of similar SW, but from what I have seen most of them lack on several points, e.g.:
 
@@ -78,5 +78,5 @@ macOS 13 / Windows 11 or later recommended
 * Mac/Win/Linux: Nape Pro nees to be configured like that: M1 -> Left-Click, M2 -> Right-Click, 01 -> Back, 02 -> Middle-Click, 03 -> Forward, 04 -> CTRL+F12
 * Win: These mice need to have USBPcap installed: Elecom Huge Plus (USB+Dongle), Logitech G502 X Plus (USB+Dongle), Corsair Ironclaw Wireless SE (BT)
 * Mac/Win/Linux: Smooth Scrolling might scroll multiple pages in pdf viewers, for that you can assign Smooth-Scrolling ON/OFF as key binding.
-* Win: The Windows App is not yet signed.
+* Win: The Windows App is not yet signed. (Click More info → Run anyway to start the installation)
 
