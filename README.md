@@ -4,6 +4,9 @@
 <p>
   <img src="images/mousemojo-light.webp" alt="MouseMojo: Buttons &amp; gestures of an Elecom Huge Plus trackball" width="100%">
 </p>
+<p>
+  <img src="images/mousemojo-ring.webp" alt="MouseMojo: MojoRing with quick actions" width="100%">
+</p>
 
 This is MouseMojo, an app for macOS which lets you freely remap button combinations, OS actions and more to any button of your mouse.
 
