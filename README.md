@@ -75,4 +75,5 @@ macOS 13 / Windows 11 or later recommended
 * Win: USBPcap needs to be installed if the mouse has 6 or more buttons and does not support HID++ or does not have on-board storage. From the already tested mice these are affected: Elecom Huge Plus (USB+Dongle), Logitech G502 X Plus (USB+Dongle), Corsair Ironclaw Wireless SE (BT). 
 * Mac/Win/Linux: Smooth Scrolling might scroll multiple pages in pdf viewers, for that you can assign Smooth-Scrolling ON/OFF as key binding.
 * Win: The Windows App is not yet signed. (Click More info → Run anyway to start the installation)
+* Mac: If there is a "opening failed" failure after a reinstallation, please restart the Mac.
 
