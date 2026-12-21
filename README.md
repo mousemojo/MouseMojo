@@ -48,11 +48,11 @@ Already tested mice with example profiles are:
 * ProtoArc EM06 (Bluetooth, USB dongle, USB cable)
 * Razer Basilisk X HyperSpeed (Bluetooth)
 * Razer DeathAdder Essential (USB cable)
-* 
+* Elecom Deft Pro Trackball (Bluetooth, USB dongle, USB cable)
 
-If you want to test it out, you can use the free test version here (macOS and Windows): [Beta Test Version](https://github.com/mousemojo/MouseMojo/releases/tag/v0.9.1-beta)
+If you want to test it out, you can use the free test version here (macOS/Windows/Linux): [Beta Test Version](https://github.com/mousemojo/MouseMojo/releases/tag/v0.9.1-beta)
 
-PS: There is also a Linux version planned, and also a HW dongle which runs the app if you do not want / cannot install SW on your machine. Let me know if you’re interested in it.
+PS: There is also a HW dongle planned, which runs the app if you do not want / cannot install SW on your machine. Let me know if you’re interested in it.
 
 ## How to:
 
