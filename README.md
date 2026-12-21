@@ -62,7 +62,7 @@ PS: There is also a HW dongle planned, which runs the app if you do not want / c
   * If some buttons are not connected, go to “Mouse wizard” and follow the instructions. If the buttons are still not connected, you can send the report to MouseMojo and the app will be adapted accordingly.
 
 
-macOS 13 / Windows 11 or later recommended
+macOS 13 / Windows 11 or later recommended. For proper use disable similar SW like X-Mouse Button Control, SteerMouse, Elecom Mouse Assistant, etc., there might be issues when they are working simultaneously.
 
 ## Restrictions:
 
